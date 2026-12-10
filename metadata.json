@@ -1,0 +1,6 @@
+{
+  "name": "Susyandriani072 SMP",
+  "description": "Portal resmi dan platform shop server Minecraft Susyandriani072 SMP — Lobby Mod, Survival War, Survival MMORPG, Survival Vanilla, Tycoon, dan One Block.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
